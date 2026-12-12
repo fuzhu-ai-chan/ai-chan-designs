@@ -286,6 +286,19 @@ b48cba31f6e8401c4ff657aa773ed11a730a8b71b6a18ce6a103c70630193794  角色\nanbeig
 38945c84551d6d13a07d0efa4892ea7496c2644946ee26f6a12555ae1f8c7a94  角色\nanbeige\04_Q版\nanbeige Q版 b.png
 bb5ce7762febed18791c9fefa3b985883f4ff49bf7418e4a9549aeca07d58574  角色\nanbeige\05_头像\nanbeige 头像 a.png
 03fb5436e2d29addc291d6561ca62944eb705fd31a06417d0cbf0075cdd6813b  角色\nanbeige\05_头像\nanbeige 头像 b.png
+0559ab39cb5ee75ec6addb59a3b2bfb0b03832dc990c911adc1704df94e83577  角色\nanobanana\01_立绘\nanobanana a 中.png
+93b6f55ee1b6747e2ede7fc33561cf189ead412dfdbe234521534f6254e497aa  角色\nanobanana\01_立绘\nanobanana a 大.png
+46616d5ac92a8d69385bb4fdb5e245d1498b2f472c93559c0b7bffcc0fb8a60f  角色\nanobanana\01_立绘\nanobanana a 小.png
+8d26769cb51ec2b123f04713b933785895b287fc1a8560d6570da5be6cc3f23e  角色\nanobanana\01_立绘\nanobanana b 中.png
+694379ba62a6885a6df51a09ea9f842a4b1edd99b4d9d361dec2088dbfa07d7d  角色\nanobanana\01_立绘\nanobanana b 大.png
+6776350159302b5e5c6c940a9f11f3ef076091edcd6154178b8d26a3c28fd170  角色\nanobanana\01_立绘\nanobanana b 小.png
+5a3077b96e37b9d71d0facfe3a4bb5039bafbdc66fd021065d4c3fcf491e7e75  角色\nanobanana\02_三视图\nanobanana 三视图 奇幻.png
+25058da64a266566b0fd0a81ed4a059ed75811d1a04ecff77702d801db939307  角色\nanobanana\02_三视图\nanobanana 三视图 科技.png
+e3c61248bc7c541f642684f51382a79f95821a8d0e3fc3dba6a1978b0ba3a4f7  角色\nanobanana\03_补充设定\nanobanana 补充设定.png
+3e6223e6c16494835e12d607d36a96fa754c8f51f15b8dd02b47220672908e85  角色\nanobanana\04_Q版\nanobanana Q版 a.png
+c75b6fb25faac42191f27e0a23d159cad7b42f44e378b5c6055d968da3ac5b78  角色\nanobanana\04_Q版\nanobanana Q版 b.png
+03c4a6e12ea71c3cf29e4dfaee5c06110080189b2298f6013a9fa20b68c16089  角色\nanobanana\05_头像\nanobanana 头像 a.png
+4992b2f46f8e9dfaaf4ca04f033a2d7e993c6064b6d652ccb3a5dda563bd80c9  角色\nanobanana\05_头像\nanobanana 头像 b.png
 8014d418269e615b2b2f3bf30723a2d5  角色\nemotron\01_立绘\nemotron a 中.png
 a037d7861e7803eca90f8d92b8841a43  角色\nemotron\01_立绘\nemotron a 大.png
 71cf20e300102dff94e3fa32d26ad2ff  角色\nemotron\01_立绘\nemotron a 小.png
