@@ -78,7 +78,7 @@
 |---|---|---:|---:|---|
 | **Gemini 娘（14 档 · 12-25 三强高定翻新 Neon / Argon / Carbon · 新增历代 GA 六档/八位主推图并刷新 14 档/16 位全图鉴，旧版均归档）** | [`衍生差分区/gemini/`](衍生差分区/gemini/) | 14 | 4 | ZipZipPipe（合图联动原创 Gemma/NB） |
 | **Claude 娘（6 档 · 12-25 新增 Opus 5.5 顶级人机协作态并刷新六档全家福对比，旧版均归档）** | [`衍生差分区/claude/`](衍生差分区/claude/) | 6 | 1 | ZipZipPipe |
-| **GPT 娘（9 档满编 · 12-26 补全 GPT-6 全系列历代 `6 Astra / 6.2 Astra / 6 Sol / 6.1 Sol` 并新增九位两行全家福与 Astra/Sol 三代对照，旧版均归档）** | [`衍生差分区/chatgpt/`](衍生差分区/chatgpt/) | 9 | 4 | ZipZipPipe |
+| **GPT 娘（10 档满编 · 12-26 新增 `6.1 Terra · Skydive` 实时桌面速降态、同档双态对照与十位两行全家福，旧版均归档）** | [`衍生差分区/chatgpt/`](衍生差分区/chatgpt/) | 10 | 5 | ZipZipPipe |
 | **Qwen 千问娘（4 档 · 12-20 全员海派翻新统一，旧 27B 与旧三档均归档）** | [`衍生差分区/qwen/`](衍生差分区/qwen/) | 4 | 1 | ZipZipPipe |
 | **GLM 智谱娘（4 档 · 狐耳女仆 · 含 GLM-Flash 翻新、GLM-5.4 与 GLM-5.5，旧版均归档）** | [`衍生差分区/glm/`](衍生差分区/glm/) | 4 | 1 | ZipZipPipe |
 | **Kimi 娘（月之暗面乐手 · 2 档 · 12-22 K3.2 Flash 5.65H 香槟金点缀升级与双档对比刷新，旧版归档）** | [`衍生差分区/kimi/`](衍生差分区/kimi/) | 2 | 1 | ZipZipPipe |
@@ -86,7 +86,7 @@
 | **DeepSeek 娘（Flash 档）** | [`衍生差分区/deepseek/`](衍生差分区/deepseek/) | 1 | — | 上善无形 & ZipZipPipe（CC BY-NC） |
 | **豆包（4 档分级衍生）** | [`衍生差分区/doubao/`](衍生差分区/doubao/) | 4 | 1 | 非 ZipZipPipe 原创 · 见 [`doubao/说明.md`](衍生差分区/doubao/说明.md) |
 
-详见 [`衍生差分区/README.md`](衍生差分区/README.md)（共 9 家族 / 46 张现行差分立绘 + 14 张并排对比图 + 50 张旧版归档 = 110 张）。
+详见 [`衍生差分区/README.md`](衍生差分区/README.md)（共 9 家族 / 47 张现行差分立绘 + 15 张并排对比图 + 51 张旧版归档 = 113 张）。
 
 ## 限定皮肤区（节日 / 主题大立绘限定皮肤）
 
