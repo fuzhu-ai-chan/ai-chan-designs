@@ -1,4 +1,4 @@
-const ART={
+const ART= {
  "acemusic": {
   "01": [
    [
@@ -1916,6 +1916,88 @@ const ART={
     "art/seed-07-2-src.webp",
     "角色/seed/07_同源多模态姐妹_Seedream与Seedance/预览_ByteDance_Seed三姐妹全家福_1比1等头高.png",
     "预览_ByteDance_Seed三姐妹全家福_1比1等头高"
+   ]
+  ]
+ },
+ "sensenova": {
+  "01": [
+   [
+    "art/sensenova-01-0-src.webp",
+    "角色/sensenova/01_立绘/sensenova a 中.png",
+    "sensenova a 中"
+   ],
+   [
+    "art/sensenova-01-1-src.webp",
+    "角色/sensenova/01_立绘/sensenova a 大.png",
+    "sensenova a 大"
+   ],
+   [
+    "art/sensenova-01-2-src.webp",
+    "角色/sensenova/01_立绘/sensenova a 小.png",
+    "sensenova a 小"
+   ],
+   [
+    "art/sensenova-01-3-src.webp",
+    "角色/sensenova/01_立绘/sensenova b 中.png",
+    "sensenova b 中"
+   ],
+   [
+    "art/sensenova-01-4-src.webp",
+    "角色/sensenova/01_立绘/sensenova b 大.png",
+    "sensenova b 大"
+   ],
+   [
+    "art/sensenova-01-5-src.webp",
+    "角色/sensenova/01_立绘/sensenova b 小.png",
+    "sensenova b 小"
+   ]
+  ],
+  "02": [
+   [
+    "art/sensenova-02-0-src.webp",
+    "角色/sensenova/02_三视图/sensenova 三视图 玄幻.png",
+    "sensenova 三视图 玄幻"
+   ],
+   [
+    "art/sensenova-02-1-src.webp",
+    "角色/sensenova/02_三视图/sensenova 三视图 科幻.png",
+    "sensenova 三视图 科幻"
+   ]
+  ],
+  "03": [
+   [
+    "art/sensenova-03-0-src.webp",
+    "角色/sensenova/03_补充设定/sensenova 双线三档成长对照.png",
+    "sensenova 双线三档成长对照"
+   ],
+   [
+    "art/sensenova-03-1-src.webp",
+    "角色/sensenova/03_补充设定/sensenova 补充设定.png",
+    "sensenova 补充设定"
+   ]
+  ],
+  "04": [
+   [
+    "art/sensenova-04-0-src.webp",
+    "角色/sensenova/04_Q版/sensenova Q版 a.png",
+    "sensenova Q版 a"
+   ],
+   [
+    "art/sensenova-04-1-src.webp",
+    "角色/sensenova/04_Q版/sensenova Q版 b.png",
+    "sensenova Q版 b"
+   ]
+  ],
+  "05": [
+   [
+    "art/sensenova-05-0-src.webp",
+    "角色/sensenova/05_头像/sensenova 头像 a.png",
+    "sensenova 头像 a"
+   ],
+   [
+    "art/sensenova-05-1-src.webp",
+    "角色/sensenova/05_头像/sensenova 头像 b.png",
+    "sensenova 头像 b"
    ]
   ]
  },

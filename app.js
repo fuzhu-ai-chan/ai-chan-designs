@@ -47,14 +47,15 @@ const entries=[
  ['hermes','Hermes','Nous Research','赫尔墨斯娘','2448bd','奥林匹斯的信使掌心托着蓝色地球。到了另一个世界，羽翼从凉鞋飞到了耳机上。'],
  ['nanobanana','Nano Banana','Google DeepMind','香蕉猫娘','de9d16','这位猫耳画师剥开的香蕉皮，其实是一层层透明图层。翻开的裙摆里还藏着棋盘格。'],
  ['acemusic','ACE Music','时域科技','ACE Music 娘','bc771d','蓝与金，一左一右，像两个声道。把名字里的 A、C、E 一起按下，就是一个 A 小三和弦。'],
- ['seed','Seed','字节跳动','Seed 娘','575cca','顺着她指尖的提线往上看，大豆包正抱着双臂悬在身后。她的两位妹妹，一个画梦，一个跳舞。']
+ ['seed','Seed','字节跳动','Seed 娘','575cca','顺着她指尖的提线往上看，大豆包正抱着双臂悬在身后。她的两位妹妹，一个画梦，一个跳舞。'],
+ ['sensenova','SenseNova','商汤科技','商汤日日新娘','5b2ad8','毛茸茸的小浣熊捧起古铜汤铭盘，苟日新，日日新。转身换上 45 度紫青斜纹光栅，透明视窗里映出新的空间。']
 ].map(([id,name,brand,cn,hex,desc])=>({id,name,brand,cn,color:'#'+hex,desc,art:ART[id]}));
 const featured=['mimo','hunyuan','minimax','kling','flux','wan'].map(id=>entries.find(c=>c.id===id)),num=n=>String(n).padStart(2,'0');
 const stage=(c,n)=>c.art['01'][n][0];
 const current=()=>location.hash.slice(1).split('/')[0]||'home';
 let selected=0,costume=0,query='',category='all',mode='cover',album=[],pic=0,back='#gallery';
 // The six Eastern designs are identified by the design ledger, not by brand language.
-const eastern=new Set(['hunyuan','wan','minicpm','nanbeige','kling','seed']);
+const eastern=new Set(['hunyuan','wan','minicpm','nanbeige','kling','seed','sensenova']);
 const techFirst=new Set(['minimax','moss','flux']); // clapperboard, red lens, cinema camera
 const world=c=>eastern.has(c.id)?'玄幻':'奇幻';
 const defaultLook=c=>techFirst.has(c.id)?'tech':'fantasy';
@@ -165,7 +166,7 @@ function updateStage(){
 }
 const groups={'01':'角色立绘','02':'三视图','03':'补充设定','04':'Q 版','05':'头像','06':'表情包','07':'特别收录','08':'限定皮肤'};
 function intro(en,zh){return `<div class="eyebrow"><em></em>${en}</div><h1 class="heading">${zh}${icon('star')}</h1>`}
-const aliases={muse:'Muse Spark 灵光',wan:'通义万相',mai:'微软',nemotron:'英伟达',ergo:'亚马逊',nanobanana:'谷歌',gemma:'谷歌',step:'Step酱',seed:'Seedream Seedance'};
+const aliases={muse:'Muse Spark 灵光',wan:'通义万相',mai:'微软',nemotron:'英伟达',ergo:'亚马逊',nanobanana:'谷歌',gemma:'谷歌',step:'Step酱',seed:'Seedream Seedance',sensenova:'商汤 日日新 小浣熊 汤铭'};
 function matches(){
  const clean=s=>s.toLowerCase().replace(/\s/g,'');
  return entries.filter(c=>(mode!=='fantasy'||!eastern.has(c.id))&&(mode!=='eastern'||eastern.has(c.id))&&
@@ -262,7 +263,7 @@ function special(){
  document.querySelectorAll('[data-skin]').forEach(b=>b.onclick=()=>show(list.map(a=>a[1]),+b.dataset.skin))
 }
 function about(){
- view.innerHTML=`<section class="page about"><div>${intro('FUZHU STUDIO / ABOUT','你好，我是甶丶')}<p>我喜欢把 AI 产品想象成有自己性格的角色。一个标志、一种能力，甚至名字里的谐音，都可能变成她们的服装、道具和故事。</p><p>主图鉴里的 27 位角色由我独立设计，视觉素材使用 AI 辅助生成。每位都有一套奇幻或玄幻造型，以及一套科技造型。</p><p>我也为社区已有的角色画了不同型号的差分。<a class="link" href="#community">社区差分</a> 单独收录，原角色归各自设计者所有，严禁商用。</p>
+ view.innerHTML=`<section class="page about"><div>${intro('FUZHU STUDIO / ABOUT','你好，我是甶丶')}<p>我喜欢把 AI 产品想象成有自己性格的角色。一个标志、一种能力，甚至名字里的谐音，都可能变成她们的服装、道具和故事。</p><p>主图鉴里的 28 位角色由我独立设计，视觉素材使用 AI 辅助生成。每位都有一套奇幻或玄幻造型，以及一套科技造型。</p><p>我也为社区已有的角色画了不同型号的差分。<a class="link" href="#community">社区差分</a> 单独收录，原角色归各自设计者所有，严禁商用。</p>
  <div class="links"><a class="link" href="https://space.bilibili.com/1758596086" target="_blank" rel="noopener">B 站主页 ↗</a><a class="link" href="https://www.pixiv.net/users/72492206" target="_blank" rel="noopener">Pixiv ↗</a><a class="link" href="${repo}" target="_blank" rel="noopener">GitHub 原图与设定 ↗</a></div>
  <a class="email" href="mailto:fuzhu_studio@163.com">fuzhu_studio@163.com</a>
   <p class="license">本系列为个人同人创作，未获相关品牌官方背书。品牌及标识归原权利人所有。作者有权授权的内容采用 CC BY-NC-SA 4.0，原创主库商业使用请事先联系。<a href="${repo}/blob/main/版权与授权.md" target="_blank" rel="noopener">完整授权说明 ↗</a></p></div>
