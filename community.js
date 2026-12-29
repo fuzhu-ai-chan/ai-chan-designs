@@ -8,7 +8,7 @@ const families=[
  ['glm','GLM','智谱娘','5075ce','glm-5-4'],
  ['kimi','Kimi','月之暗面乐手','414784','kimi-k3-1-pro'],
  ['mistral','Mistral','火枪手猫娘','ef8c27','mistral-5-flash'],
- ['grok','Grok','黑洞与日蚀','9e2a3b','grok-5']
+ ['grok','Grok','黑洞与日蚀','9e2a3b','grok-4-8']
 ].map(([id,name,theme,color,cover])=>({id,name,theme,color:'#'+color,cover,
  author:'ZipZipPipe',...COMMUNITY[id]}));
 
