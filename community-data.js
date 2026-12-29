@@ -432,5 +432,32 @@ const COMMUNITY = {
         "thumb": "community-v5/mistral-board-1-sm.webp"
       }
     ]
+  },
+  "grok": {
+    "figures": [
+      {
+        "key": "grok-4-8",
+        "label": "4.8",
+        "source": "衍生差分区/grok/01_差分立绘/grok_4_8_立绘.png",
+        "image": "community-v5/grok-4-8.webp",
+        "thumb": "community-v5/grok-4-8-sm.webp"
+      },
+      {
+        "key": "grok-5",
+        "label": "5",
+        "source": "衍生差分区/grok/01_差分立绘/grok_5_立绘.png",
+        "image": "community-v5/grok-5.webp",
+        "thumb": "community-v5/grok-5-sm.webp"
+      }
+    ],
+    "boards": [
+      {
+        "key": "grok-board-1",
+        "label": "双档对比",
+        "source": "衍生差分区/grok/02_家族对比图/预览_Grok双档并排对比.png",
+        "image": "community-v5/grok-board-1.webp",
+        "thumb": "community-v5/grok-board-1-sm.webp"
+      }
+    ]
   }
 };
