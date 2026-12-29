@@ -8,9 +8,10 @@ const families=[
  ['glm','GLM','智谱娘','5075ce','glm-5-4'],
  ['kimi','Kimi','月之暗面乐手','414784','kimi-k3-1-pro'],
  ['mistral','Mistral','火枪手猫娘','ef8c27','mistral-5-flash'],
- ['grok','Grok','黑洞与日蚀','9e2a3b','grok-4-8']
-].map(([id,name,theme,color,cover])=>({id,name,theme,color:'#'+color,cover,
- author:'ZipZipPipe',...COMMUNITY[id]}));
+ ['grok','Grok','黑洞与日蚀','9e2a3b','grok-4-8'],
+ ['deepseek','DeepSeek','鲸鱼女仆','4d6bfe','deepseek-v4-pro','上善无形 & ZipZipPipe']
+].map(([id,name,theme,color,cover,author='ZipZipPipe'])=>({id,name,theme,color:'#'+color,cover,
+ author,...COMMUNITY[id]}));
 
 function community(id,selectedKey){
  const f=families.find(a=>a.id===id);
@@ -23,7 +24,7 @@ function community(id,selectedKey){
   view.innerHTML=`<section class="page communityIndex">
    <div class="sectionHead"><div>${intro('COMMUNITY / '+num(families.length),'社区差分')}</div>
     <p>基于社区已有形象，绘制不同型号的角色差分。<br><strong>${total('figures')}</strong> 张立绘　<strong>${total('boards')}</strong> 张家族对比图</p></div>
-   <div class="creditLine"><span>原角色设计：ZipZipPipe</span>
+   <div class="creditLine"><span>原角色设计：ZipZipPipe（DeepSeek 含上善无形）</span>
    <span>衍生绘制：甶丶 · AI 辅助制作</span><a href="${rootURL}" target="_blank" rel="noopener">须双署名 · 严禁商用 ↗</a></div>
    <div class="families">${families.map(a=>{
     const cover=a.figures.find(x=>x.key===a.cover);

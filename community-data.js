@@ -459,5 +459,32 @@ const COMMUNITY = {
         "thumb": "community-v5/grok-board-1-sm.webp"
       }
     ]
+  },
+  "deepseek": {
+    "figures": [
+      {
+        "key": "deepseek-flash",
+        "label": "V4.1-Flash",
+        "source": "衍生差分区/deepseek/01_差分立绘/deepseek_flash_立绘.png",
+        "image": "community-v5/deepseek-flash.webp",
+        "thumb": "community-v5/deepseek-flash-sm.webp"
+      },
+      {
+        "key": "deepseek-v4-pro",
+        "label": "V4 Pro",
+        "source": "衍生差分区/deepseek/01_差分立绘/deepseek_v4_pro_立绘.png",
+        "image": "community-v5/deepseek-v4-pro.webp",
+        "thumb": "community-v5/deepseek-v4-pro-sm.webp"
+      }
+    ],
+    "boards": [
+      {
+        "key": "deepseek-board-1",
+        "label": "双档对比",
+        "source": "衍生差分区/deepseek/02_家族对比图/预览_DeepSeek双档并排对比.png",
+        "image": "community-v5/deepseek-board-1.webp",
+        "thumb": "community-v5/deepseek-board-1-sm.webp"
+      }
+    ]
   }
 };
