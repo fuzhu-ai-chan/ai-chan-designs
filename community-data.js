@@ -348,13 +348,6 @@ const COMMUNITY = {
         "thumb": "community-v5/glm-flash-sm.webp"
       },
       {
-        "key": "glm-flagship",
-        "label": "旗舰",
-        "source": "衍生差分区/glm/01_差分立绘/glm_旗舰_立绘.png",
-        "image": "community-v5/glm-flagship.webp",
-        "thumb": "community-v5/glm-flagship-sm.webp"
-      },
-      {
         "key": "glm-5-4",
         "label": "5.4",
         "source": "衍生差分区/glm/01_差分立绘/glm_5_4_立绘.png",
@@ -387,6 +380,13 @@ const COMMUNITY = {
         "source": "衍生差分区/kimi/01_差分立绘/kimi_k3_2_flash_立绘.png",
         "image": "community-v5/kimi-k3-2-flash.webp",
         "thumb": "community-v5/kimi-k3-2-flash-sm.webp"
+      },
+      {
+        "key": "kimi-k2-8",
+        "label": "K2.8",
+        "source": "衍生差分区/kimi/01_差分立绘/kimi_k2_8_立绘.png",
+        "image": "community-v5/kimi-k2-8.webp",
+        "thumb": "community-v5/kimi-k2-8-sm.webp"
       },
       {
         "key": "kimi-k3-1-pro",
