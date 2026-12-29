@@ -793,6 +793,73 @@ const ART= {
    ]
   ]
  },
+ "lingguang": {
+  "01": [
+   [
+    "art/lingguang-01-0-src.webp",
+    "角色/lingguang/01_立绘/lingguang a 奇幻.png",
+    "lingguang a 奇幻"
+   ],
+   [
+    "art/lingguang-01-1-src.webp",
+    "角色/lingguang/01_立绘/lingguang b 科幻.png",
+    "lingguang b 科幻"
+   ]
+  ],
+  "02": [
+   [
+    "art/lingguang-02-0-src.webp",
+    "角色/lingguang/02_三视图/lingguang 三视图 奇幻.png",
+    "lingguang 三视图 奇幻"
+   ],
+   [
+    "art/lingguang-02-1-src.webp",
+    "角色/lingguang/02_三视图/lingguang 三视图 科幻.png",
+    "lingguang 三视图 科幻"
+   ]
+  ],
+  "03": [
+   [
+    "art/lingguang-03-0-src.webp",
+    "角色/lingguang/03_补充设定/lingguang 补充设定.png",
+    "lingguang 补充设定"
+   ],
+   [
+    "art/lingguang-03-1-src.webp",
+    "角色/lingguang/03_补充设定/lingguang 双线1比1对照.png",
+    "lingguang 双线1比1对照"
+   ],
+   [
+    "art/lingguang-03-2-src.webp",
+    "角色/lingguang/03_补充设定/lingguang 蚂蚁百灵姐妹1比1全家福.png",
+    "lingguang 蚂蚁百灵姐妹1比1全家福"
+   ]
+  ],
+  "04": [
+   [
+    "art/lingguang-04-0-src.webp",
+    "角色/lingguang/04_Q版/lingguang Q版 a.png",
+    "lingguang Q版 a"
+   ],
+   [
+    "art/lingguang-04-1-src.webp",
+    "角色/lingguang/04_Q版/lingguang Q版 b.png",
+    "lingguang Q版 b"
+   ]
+  ],
+  "05": [
+   [
+    "art/lingguang-05-0-src.webp",
+    "角色/lingguang/05_头像/lingguang 头像 a.png",
+    "lingguang 头像 a"
+   ],
+   [
+    "art/lingguang-05-1-src.webp",
+    "角色/lingguang/05_头像/lingguang 头像 b.png",
+    "lingguang 头像 b"
+   ]
+  ]
+ },
  "longcat": {
   "01": [
    [
