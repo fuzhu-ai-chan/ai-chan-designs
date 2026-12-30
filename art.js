@@ -751,19 +751,19 @@ const ART= {
   ],
   "02": [
    [
-    "art/ling-02-0-src.webp",
+    "art/ling-02-0-src.webp?v=879dba520331",
     "角色/ling/02_三视图/ling 三视图 拼接版 奇幻.png",
     "ling 三视图 拼接版 奇幻"
    ],
    [
-    "art/ling-02-1-src.webp",
+    "art/ling-02-1-src.webp?v=a4960bfbb772",
     "角色/ling/02_三视图/ling 三视图 拼接版 科技.png",
     "ling 三视图 拼接版 科技"
    ]
   ],
   "03": [
    [
-    "art/ling-03-0-src.webp",
+    "art/ling-03-0-src.webp?v=7aac19fbe692",
     "角色/ling/03_补充设定/ling 补充设定.png",
     "ling 补充设定"
    ]
@@ -775,19 +775,19 @@ const ART= {
     "ling Q版 a"
    ],
    [
-    "art/ling-04-1-src.webp",
+    "art/ling-04-1-src.webp?v=a99e98a0c253",
     "角色/ling/04_Q版/ling Q版 b.png",
     "ling Q版 b"
    ]
   ],
   "05": [
    [
-    "art/ling-05-0-src.webp",
+    "art/ling-05-0-src.webp?v=b5fa82f18590",
     "角色/ling/05_头像/ling 头像 a.png",
     "ling 头像 a"
    ],
    [
-    "art/ling-05-1-src.webp",
+    "art/ling-05-1-src.webp?v=b409eb9d3efc",
     "角色/ling/05_头像/ling 头像 b.png",
     "ling 头像 b"
    ]

@@ -65,7 +65,7 @@ const lookFor=c=>mode==='cover'?defaultLook(c):mode==='eastern'?'fantasy':mode;
 const heroChoices=new Map();
 function thumbnail(c,look){
  const fresh=look==='icon'?defaultLook(c)==='fantasy':c.id==='muse';
- return `portraits-v${fresh?5:4}/${c.id}-${look}.webp?v=fc3857f67908`;
+ return `portraits-v${fresh?5:4}/${c.id}-${look}.webp?v=c9c787bf2ce2`;
 }
 const indexOf=c=>num(entries.indexOf(c)+1);
 const viewer=$('#viewer'),mail=$('#mail');
