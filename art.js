@@ -719,7 +719,7 @@ const ART= {
  "ling": {
   "01": [
    [
-    "art/ling-01-0-src.webp?v=e3d76c9941",
+    "art/ling-01-0-src.webp?v=5d8ac0d4e83e",
     "角色/ling/01_立绘/ling a 中.png",
     "ling a 中"
    ],
@@ -744,7 +744,7 @@ const ART= {
     "ling b 大"
    ],
    [
-    "art/ling-01-5-src.webp?v=3d7cbdbad5",
+    "art/ling-01-5-src.webp?v=346b19a9fded",
     "角色/ling/01_立绘/ling b 小.png",
     "ling b 小"
    ]
@@ -770,7 +770,7 @@ const ART= {
   ],
   "04": [
    [
-    "art/ling-04-0-src.webp?v=a0dfdbc919",
+    "art/ling-04-0-src.webp?v=5ae3d7522061",
     "角色/ling/04_Q版/ling Q版 a.png",
     "ling Q版 a"
    ],
