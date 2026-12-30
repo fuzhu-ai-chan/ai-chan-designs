@@ -937,6 +937,88 @@ const ART= {
    ]
   ]
  },
+ "magi": {
+  "01": [
+   [
+    "art/magi-01-0-src.webp",
+    "角色/magi/01_立绘/magi a 中.png",
+    "magi a 中"
+   ],
+   [
+    "art/magi-01-1-src.webp",
+    "角色/magi/01_立绘/magi a 大.png",
+    "magi a 大"
+   ],
+   [
+    "art/magi-01-2-src.webp",
+    "角色/magi/01_立绘/magi a 小.png",
+    "magi a 小"
+   ],
+   [
+    "art/magi-01-3-src.webp",
+    "角色/magi/01_立绘/magi b 中.png",
+    "magi b 中"
+   ],
+   [
+    "art/magi-01-4-src.webp",
+    "角色/magi/01_立绘/magi b 大.png",
+    "magi b 大"
+   ],
+   [
+    "art/magi-01-5-src.webp",
+    "角色/magi/01_立绘/magi b 小.png",
+    "magi b 小"
+   ]
+  ],
+  "02": [
+   [
+    "art/magi-02-0-src.webp",
+    "角色/magi/02_三视图/magi 三视图 奇幻.png",
+    "magi 三视图 奇幻"
+   ],
+   [
+    "art/magi-02-1-src.webp",
+    "角色/magi/02_三视图/magi 三视图 科幻.png",
+    "magi 三视图 科幻"
+   ]
+  ],
+  "03": [
+   [
+    "art/magi-03-0-src.webp",
+    "角色/magi/03_补充设定/magi 双线三档成长对照.png",
+    "magi 双线三档成长对照"
+   ],
+   [
+    "art/magi-03-1-src.webp",
+    "角色/magi/03_补充设定/magi 补充设定.png",
+    "magi 补充设定"
+   ]
+  ],
+  "04": [
+   [
+    "art/magi-04-0-src.webp",
+    "角色/magi/04_Q版/magi Q版 a.png",
+    "magi Q版 a"
+   ],
+   [
+    "art/magi-04-1-src.webp",
+    "角色/magi/04_Q版/magi Q版 b.png",
+    "magi Q版 b"
+   ]
+  ],
+  "05": [
+   [
+    "art/magi-05-0-src.webp",
+    "角色/magi/05_头像/magi 头像 a.png",
+    "magi 头像 a"
+   ],
+   [
+    "art/magi-05-1-src.webp",
+    "角色/magi/05_头像/magi 头像 b.png",
+    "magi 头像 b"
+   ]
+  ]
+ },
  "mai": {
   "01": [
    [

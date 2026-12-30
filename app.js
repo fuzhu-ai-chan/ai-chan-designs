@@ -49,7 +49,8 @@ const entries=[
  ['acemusic','ACE Music','时域科技','ACE Music 娘','bc771d','蓝与金，一左一右，像两个声道。把名字里的 A、C、E 一起按下，就是一个 A 小三和弦。'],
  ['seed','Seed','字节跳动','Seed 娘','575cca','顺着她指尖的提线往上看，大豆包正抱着双臂悬在身后。她的两位妹妹，一个画梦，一个跳舞。'],
  ['sensenova','SenseNova','商汤科技','商汤日日新娘','5b2ad8','毛茸茸的小浣熊捧起古铜汤铭盘，苟日新，日日新。转身换上 45 度紫青斜纹光栅，透明视窗里映出新的空间。'],
- ['lingguang','LingGuang','蚂蚁集团','灵光娘','099cec','百灵脚边的影子推开影门，折出三面棱镜彩光。扛起钥匙杖替你搞定闪应用与大小事，顺便陪你无滤镜整活。']
+ ['lingguang','LingGuang','蚂蚁集团','灵光娘','099cec','百灵脚边的影子推开影门，折出三面棱镜彩光。扛起钥匙杖替你搞定闪应用与大小事，顺便陪你无滤镜整活。'],
+ ['magi','MAGI','Sand.ai','MAGI 娘','b8732e','沙漠耳廓狐提着一盏流沙沙漏，金砂里泛出胶片与声波。换上白色长风衣，透明靴跟里依然藏着流动的时间。']
 ].map(([id,name,brand,cn,hex,desc])=>({id,name,brand,cn,color:'#'+hex,desc,art:ART[id]}));
 const featured=['mimo','hunyuan','minimax','kling','flux','wan'].map(id=>entries.find(c=>c.id===id)),num=n=>String(n).padStart(2,'0');
 const stage=(c,n)=>c.art['01'][n][0];
@@ -167,7 +168,7 @@ function updateStage(){
 }
 const groups={'01':'角色立绘','02':'三视图','03':'补充设定','04':'Q 版','05':'头像','06':'表情包','07':'特别收录','08':'限定皮肤'};
 function intro(en,zh){return `<div class="eyebrow"><em></em>${en}</div><h1 class="heading">${zh}${icon('star')}</h1>`}
-const aliases={muse:'Muse Spark',wan:'通义万相',mai:'微软',nemotron:'英伟达',ergo:'亚马逊',nanobanana:'谷歌',gemma:'谷歌',step:'Step酱',seed:'Seedream Seedance',sensenova:'商汤 日日新 小浣熊 汤铭',lingguang:'灵光 蚂蚁 百灵 闪应用 帮我管 扎啤'};
+const aliases={muse:'Muse Spark',wan:'通义万相',mai:'微软',nemotron:'英伟达',ergo:'亚马逊',nanobanana:'谷歌',gemma:'谷歌',step:'Step酱',seed:'Seedream Seedance',sensenova:'商汤 日日新 小浣熊 汤铭',lingguang:'灵光 蚂蚁 百灵 闪应用 帮我管 扎啤',magi:'Sand.ai 三呆科技 沙漠狐 耳廓狐 沙漏 MAGI-2 VidMuse'};
 function matches(){
  const clean=s=>s.toLowerCase().replace(/\s/g,'');
  return entries.filter(c=>(mode!=='fantasy'||!eastern.has(c.id))&&(mode!=='eastern'||eastern.has(c.id))&&
@@ -265,7 +266,7 @@ function special(){
  document.querySelectorAll('[data-skin]').forEach(b=>b.onclick=()=>show(list.map(a=>a[1]),+b.dataset.skin))
 }
 function about(){
- view.innerHTML=`<section class="page about"><div>${intro('FUZHU STUDIO / ABOUT','你好，我是甶丶')}<p>我喜欢把 AI 产品想象成有自己性格的角色。一个标志、一种能力，甚至名字里的谐音，都可能变成她们的服装、道具和故事。</p><p>主图鉴里的 29 位角色由我独立设计，视觉素材使用 AI 辅助生成。每位都有一套奇幻或玄幻造型，以及一套科技造型。</p><p>我也为社区已有的角色画了不同型号的差分。<a class="link" href="#community">社区差分</a> 单独收录，原角色归各自设计者所有，严禁商用。</p>
+ view.innerHTML=`<section class="page about"><div>${intro('FUZHU STUDIO / ABOUT','你好，我是甶丶')}<p>我喜欢把 AI 产品想象成有自己性格的角色。一个标志、一种能力，甚至名字里的谐音，都可能变成她们的服装、道具和故事。</p><p>主图鉴里的 30 位角色由我独立设计，视觉素材使用 AI 辅助生成。每位都有一套奇幻或玄幻造型，以及一套科技造型。</p><p>我也为社区已有的角色画了不同型号的差分。<a class="link" href="#community">社区差分</a> 单独收录，原角色归各自设计者所有，严禁商用。</p>
  <div class="links"><a class="link" href="https://space.bilibili.com/1758596086" target="_blank" rel="noopener">B 站主页 ↗</a><a class="link" href="https://www.pixiv.net/users/72492206" target="_blank" rel="noopener">Pixiv ↗</a><a class="link" href="${repo}" target="_blank" rel="noopener">GitHub 原图与设定 ↗</a></div>
  <a class="email" href="mailto:fuzhu_studio@163.com">fuzhu_studio@163.com</a>
   <p class="license">本系列为个人同人创作，未获相关品牌官方背书。品牌及标识归原权利人所有。作者有权授权的内容采用 CC BY-NC-SA 4.0，原创主库商业使用请事先联系。<a href="${repo}/blob/main/版权与授权.md" target="_blank" rel="noopener">完整授权说明 ↗</a></p></div>
