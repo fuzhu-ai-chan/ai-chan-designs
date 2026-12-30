@@ -724,7 +724,7 @@ const ART= {
     "ling a 中"
    ],
    [
-    "art/ling-01-1-src.webp?v=0067bf8ccf",
+    "art/ling-01-1-src.webp?v=d606dc8a4036",
     "角色/ling/01_立绘/ling a 大.png",
     "ling a 大"
    ],
@@ -734,12 +734,12 @@ const ART= {
     "ling a 小"
    ],
    [
-    "art/ling-01-3-src.webp?v=c6acf9356c",
+    "art/ling-01-3-src.webp?v=2cfb0c9029bd",
     "角色/ling/01_立绘/ling b 中.png",
     "ling b 中"
    ],
    [
-    "art/ling-01-4-src.webp?v=0111e76e37",
+    "art/ling-01-4-src.webp?v=9c094a09aee8",
     "角色/ling/01_立绘/ling b 大.png",
     "ling b 大"
    ],
@@ -820,7 +820,7 @@ const ART= {
   ],
   "03": [
    [
-    "art/lingguang-03-0-src.webp",
+    "art/lingguang-03-0-src.webp?v=56486fc7d068",
     "角色/lingguang/03_补充设定/lingguang 补充设定.png",
     "lingguang 补充设定"
    ],
@@ -830,7 +830,7 @@ const ART= {
     "lingguang 双线1比1对照"
    ],
    [
-    "art/lingguang-03-2-src.webp",
+    "art/lingguang-03-2-src.webp?v=05fd17503d93",
     "角色/lingguang/03_补充设定/lingguang 蚂蚁百灵姐妹1比1全家福.png",
     "lingguang 蚂蚁百灵姐妹1比1全家福"
    ]
