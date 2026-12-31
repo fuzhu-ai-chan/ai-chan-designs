@@ -2457,5 +2457,87 @@ const ART= {
     "workbuddy 头像 b"
    ]
   ]
+ },
+ "xinghuo": {
+  "01": [
+   [
+    "art/xinghuo-01-0-src.webp",
+    "角色/xinghuo/01_立绘/xinghuo a 中.png",
+    "xinghuo a 中"
+   ],
+   [
+    "art/xinghuo-01-1-src.webp",
+    "角色/xinghuo/01_立绘/xinghuo a 大.png",
+    "xinghuo a 大"
+   ],
+   [
+    "art/xinghuo-01-2-src.webp",
+    "角色/xinghuo/01_立绘/xinghuo a 小.png",
+    "xinghuo a 小"
+   ],
+   [
+    "art/xinghuo-01-3-src.webp",
+    "角色/xinghuo/01_立绘/xinghuo b 中.png",
+    "xinghuo b 中"
+   ],
+   [
+    "art/xinghuo-01-4-src.webp",
+    "角色/xinghuo/01_立绘/xinghuo b 大.png",
+    "xinghuo b 大"
+   ],
+   [
+    "art/xinghuo-01-5-src.webp",
+    "角色/xinghuo/01_立绘/xinghuo b 小.png",
+    "xinghuo b 小"
+   ]
+  ],
+  "02": [
+   [
+    "art/xinghuo-02-0-src.webp",
+    "角色/xinghuo/02_三视图/xinghuo 三视图 玄幻.png",
+    "xinghuo 三视图 玄幻"
+   ],
+   [
+    "art/xinghuo-02-1-src.webp",
+    "角色/xinghuo/02_三视图/xinghuo 三视图 科幻.png",
+    "xinghuo 三视图 科幻"
+   ]
+  ],
+  "03": [
+   [
+    "art/xinghuo-03-0-src.webp",
+    "角色/xinghuo/03_补充设定/xinghuo 双线三档成长对照.png",
+    "xinghuo 双线三档成长对照"
+   ],
+   [
+    "art/xinghuo-03-1-src.webp",
+    "角色/xinghuo/03_补充设定/xinghuo 补充设定.png",
+    "xinghuo 补充设定"
+   ]
+  ],
+  "04": [
+   [
+    "art/xinghuo-04-0-src.webp",
+    "角色/xinghuo/04_Q版/xinghuo Q版 a.png",
+    "xinghuo Q版 a"
+   ],
+   [
+    "art/xinghuo-04-1-src.webp",
+    "角色/xinghuo/04_Q版/xinghuo Q版 b.png",
+    "xinghuo Q版 b"
+   ]
+  ],
+  "05": [
+   [
+    "art/xinghuo-05-0-src.webp",
+    "角色/xinghuo/05_头像/xinghuo 头像 a.png",
+    "xinghuo 头像 a"
+   ],
+   [
+    "art/xinghuo-05-1-src.webp",
+    "角色/xinghuo/05_头像/xinghuo 头像 b.png",
+    "xinghuo 头像 b"
+   ]
+  ]
  }
 };
