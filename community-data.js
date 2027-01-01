@@ -257,6 +257,20 @@ const COMMUNITY = {
         "source": "衍生差分区/chatgpt/01_差分立绘/gpt_ada_立绘.png",
         "image": "community-v5/gpt-ada.webp",
         "thumb": "community-v5/gpt-ada-sm.webp"
+      },
+      {
+        "key": "gpt-6-rosalind",
+        "label": "6 Rosalind",
+        "source": "衍生差分区/chatgpt/01_差分立绘/gpt_6_rosalind_立绘.png",
+        "image": "community-v5/gpt-6-rosalind.webp",
+        "thumb": "community-v5/gpt-6-rosalind-sm.webp"
+      },
+      {
+        "key": "gpt-6.2-cyber",
+        "label": "6.2 Cyber",
+        "source": "衍生差分区/chatgpt/01_差分立绘/gpt_6.2_cyber_立绘.png",
+        "image": "community-v5/gpt-6.2-cyber.webp",
+        "thumb": "community-v5/gpt-6.2-cyber-sm.webp"
       }
     ],
     "boards": [
@@ -269,10 +283,10 @@ const COMMUNITY = {
       },
       {
         "key": "chatgpt-board-2",
-        "label": "十位全家福",
-        "source": "衍生差分区/chatgpt/02_家族对比图/预览_GPT6全系列十位全家福_两行版.png",
-        "image": "community-v5/chatgpt-board-2.webp",
-        "thumb": "community-v5/chatgpt-board-2-sm.webp"
+        "label": "十二位全家福",
+        "source": "衍生差分区/chatgpt/02_家族对比图/预览_GPT6全系列十二位全家福_两行版.png",
+        "image": "community-v5/chatgpt-board-2.webp?v=32f80c709e9f",
+        "thumb": "community-v5/chatgpt-board-2-sm.webp?v=ac1f2bca03f1"
       },
       {
         "key": "chatgpt-board-3",
