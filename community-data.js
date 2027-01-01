@@ -436,18 +436,18 @@ const COMMUNITY = {
   "grok": {
     "figures": [
       {
-        "key": "grok-4-8",
-        "label": "4.8",
-        "source": "衍生差分区/grok/01_差分立绘/grok_4_8_立绘.png",
-        "image": "community-v5/grok-4-8.webp",
-        "thumb": "community-v5/grok-4-8-sm.webp"
-      },
-      {
         "key": "grok-5",
         "label": "5",
         "source": "衍生差分区/grok/01_差分立绘/grok_5_立绘.png",
-        "image": "community-v5/grok-5.webp",
-        "thumb": "community-v5/grok-5-sm.webp"
+        "image": "community-v5/grok-5.webp?v=83e04c681e22",
+        "thumb": "community-v5/grok-5-sm.webp?v=09d39c065f72"
+      },
+      {
+        "key": "grok-3.6t",
+        "label": "3.6T",
+        "source": "衍生差分区/grok/01_差分立绘/grok_3.6t_立绘.png",
+        "image": "community-v5/grok-3.6t.webp",
+        "thumb": "community-v5/grok-3.6t-sm.webp"
       }
     ],
     "boards": [
@@ -455,8 +455,8 @@ const COMMUNITY = {
         "key": "grok-board-1",
         "label": "双档对比",
         "source": "衍生差分区/grok/02_家族对比图/预览_Grok双档并排对比.png",
-        "image": "community-v5/grok-board-1.webp",
-        "thumb": "community-v5/grok-board-1-sm.webp"
+        "image": "community-v5/grok-board-1.webp?v=766686dbc219",
+        "thumb": "community-v5/grok-board-1-sm.webp?v=76763f5ce468"
       }
     ]
   },
