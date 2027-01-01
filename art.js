@@ -2153,7 +2153,7 @@ const ART= {
  "step": {
   "01": [
    [
-    "art/step-01-0-src.webp",
+    "art/step-01-0-src.webp?v=f700cec7ecd9",
     "角色/step/01_立绘/step a 中.png",
     "step a 中"
    ],
@@ -2163,12 +2163,12 @@ const ART= {
     "step a 大"
    ],
    [
-    "art/step-01-2-src.webp",
+    "art/step-01-2-src.webp?v=c40599c87708",
     "角色/step/01_立绘/step a 小.png",
     "step a 小"
    ],
    [
-    "art/step-01-3-src.webp",
+    "art/step-01-3-src.webp?v=4aff401923f9",
     "角色/step/01_立绘/step b 中.png",
     "step b 中"
    ],
@@ -2178,7 +2178,7 @@ const ART= {
     "step b 大"
    ],
    [
-    "art/step-01-5-src.webp",
+    "art/step-01-5-src.webp?v=aa48ed80f21d",
     "角色/step/01_立绘/step b 小.png",
     "step b 小"
    ]
@@ -2197,7 +2197,7 @@ const ART= {
   ],
   "03": [
    [
-    "art/step-03-0-src.webp",
+    "art/step-03-0-src.webp?v=ef87edb8fae0",
     "角色/step/03_补充设定/step 补充设定.png",
     "step 补充设定"
    ]
@@ -2622,7 +2622,7 @@ const ART= {
    ]
   ]
  },
- "modelscope":{
+ "modelscope": {
   "01": [
    [
     "art/modelscope-01-0-src.webp",
