@@ -51,14 +51,15 @@ const entries=[
  ['sensenova','SenseNova','商汤科技','商汤日日新娘','5b2ad8','毛茸茸的小浣熊捧起古铜汤铭盘，苟日新，日日新。转身换上 45 度紫青斜纹光栅，透明视窗里映出新的空间。'],
  ['lingguang','LingGuang','蚂蚁集团','灵光娘','099cec','百灵脚边的影子推开影门，折出三面棱镜彩光。扛起钥匙杖替你搞定闪应用与大小事，顺便陪你无滤镜整活。'],
  ['magi','MAGI','Sand.ai','MAGI 娘','b8732e','沙漠耳廓狐提着一盏流沙沙漏，金砂里泛出胶片与声波。换上白色长风衣，透明靴跟里依然藏着流动的时间。'],
- ['xinghuo','Spark','科大讯飞','讯飞星火娘','1652d8','朱雀羽耳少女轻展冰蓝声波折扇，深绯长发间跃动冷蓝与炽红双焰。换上机能风衣，戴起 AR 同传镜与声纹录音棒，令万语星火燎原。']
+ ['xinghuo','Spark','科大讯飞','讯飞星火娘','1652d8','朱雀羽耳少女轻展冰蓝声波折扇，深绯长发间跃动冷蓝与炽红双焰。换上机能风衣，戴起 AR 同传镜与声纹录音棒，令万语星火燎原。'],
+ ['xingchen','XingChen','中国电信','星辰娘','1121b8','撑开绘着二十八宿的盖天星象伞，腰间铜算筹系着四色丝绳。换上瓷白风衣戴起 10000 号话务耳麦，抛物面伞下连起九州电波与天通星河。']
 ].map(([id,name,brand,cn,hex,desc])=>({id,name,brand,cn,color:'#'+hex,desc,art:ART[id]}));
 const featured=['mimo','hunyuan','minimax','kling','flux','wan'].map(id=>entries.find(c=>c.id===id)),num=n=>String(n).padStart(2,'0');
 const stage=(c,n)=>c.art['01'][n][0];
 const current=()=>location.hash.slice(1).split('/')[0]||'home';
 let selected=0,costume=0,query='',category='all',mode='cover',album=[],pic=0,back='#gallery';
 // The six Eastern designs are identified by the design ledger, not by brand language.
-const eastern=new Set(['hunyuan','wan','minicpm','nanbeige','kling','seed','sensenova','xinghuo']);
+const eastern=new Set(['hunyuan','wan','minicpm','nanbeige','kling','seed','sensenova','xinghuo','xingchen']);
 const techFirst=new Set(['minimax','moss','flux']); // clapperboard, red lens, cinema camera
 const world=c=>eastern.has(c.id)?'玄幻':'奇幻';
 const defaultLook=c=>techFirst.has(c.id)?'tech':'fantasy';
@@ -267,7 +268,7 @@ function special(){
  document.querySelectorAll('[data-skin]').forEach(b=>b.onclick=()=>show(list.map(a=>a[1]),+b.dataset.skin))
 }
 function about(){
- view.innerHTML=`<section class="page about"><div>${intro('FUZHU STUDIO / ABOUT','你好，我是甶丶')}<p>我喜欢把 AI 产品想象成有自己性格的角色。一个标志、一种能力，甚至名字里的谐音，都可能变成她们的服装、道具和故事。</p><p>主图鉴里的 31 位角色由我独立设计，视觉素材使用 AI 辅助生成。每位都有一套奇幻或玄幻造型，以及一套科技造型。</p><p>我也为社区已有的角色画了不同型号的差分。<a class="link" href="#community">社区差分</a> 单独收录，原角色归各自设计者所有，严禁商用。</p>
+ view.innerHTML=`<section class="page about"><div>${intro('FUZHU STUDIO / ABOUT','你好，我是甶丶')}<p>我喜欢把 AI 产品想象成有自己性格的角色。一个标志、一种能力，甚至名字里的谐音，都可能变成她们的服装、道具和故事。</p><p>主图鉴里的 32 位角色由我独立设计，视觉素材使用 AI 辅助生成。每位都有一套奇幻或玄幻造型，以及一套科技造型。</p><p>我也为社区已有的角色画了不同型号的差分。<a class="link" href="#community">社区差分</a> 单独收录，原角色归各自设计者所有，严禁商用。</p>
  <div class="links"><a class="link" href="https://space.bilibili.com/1758596086" target="_blank" rel="noopener">B 站主页 ↗</a><a class="link" href="https://www.pixiv.net/users/72492206" target="_blank" rel="noopener">Pixiv ↗</a><a class="link" href="${repo}" target="_blank" rel="noopener">GitHub 原图与设定 ↗</a></div>
  <a class="email" href="mailto:fuzhu_studio@163.com">fuzhu_studio@163.com</a>
   <p class="license">本系列为个人同人创作，未获相关品牌官方背书。品牌及标识归原权利人所有。作者有权授权的内容采用 CC BY-NC-SA 4.0，原创主库商业使用请事先联系。<a href="${repo}/blob/main/版权与授权.md" target="_blank" rel="noopener">完整授权说明 ↗</a></p></div>

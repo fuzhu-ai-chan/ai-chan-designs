@@ -2539,5 +2539,87 @@ const ART= {
     "xinghuo 头像 b"
    ]
   ]
+ },
+ "xingchen": {
+  "01": [
+   [
+    "art/xingchen-01-0-src.webp",
+    "角色/xingchen/01_立绘/xingchen a 中.png",
+    "xingchen a 中"
+   ],
+   [
+    "art/xingchen-01-1-src.webp",
+    "角色/xingchen/01_立绘/xingchen a 大.png",
+    "xingchen a 大"
+   ],
+   [
+    "art/xingchen-01-2-src.webp",
+    "角色/xingchen/01_立绘/xingchen a 小.png",
+    "xingchen a 小"
+   ],
+   [
+    "art/xingchen-01-3-src.webp",
+    "角色/xingchen/01_立绘/xingchen b 中.png",
+    "xingchen b 中"
+   ],
+   [
+    "art/xingchen-01-4-src.webp",
+    "角色/xingchen/01_立绘/xingchen b 大.png",
+    "xingchen b 大"
+   ],
+   [
+    "art/xingchen-01-5-src.webp",
+    "角色/xingchen/01_立绘/xingchen b 小.png",
+    "xingchen b 小"
+   ]
+  ],
+  "02": [
+   [
+    "art/xingchen-02-0-src.webp",
+    "角色/xingchen/02_三视图/xingchen 三视图 玄幻.png",
+    "xingchen 三视图 玄幻"
+   ],
+   [
+    "art/xingchen-02-1-src.webp",
+    "角色/xingchen/02_三视图/xingchen 三视图 科幻.png",
+    "xingchen 三视图 科幻"
+   ]
+  ],
+  "03": [
+   [
+    "art/xingchen-03-0-src.webp",
+    "角色/xingchen/03_补充设定/xingchen 双线三档成长对照.png",
+    "xingchen 双线三档成长对照"
+   ],
+   [
+    "art/xingchen-03-1-src.webp",
+    "角色/xingchen/03_补充设定/xingchen 补充设定.png",
+    "xingchen 补充设定"
+   ]
+  ],
+  "04": [
+   [
+    "art/xingchen-04-0-src.webp",
+    "角色/xingchen/04_Q版/xingchen Q版 a.png",
+    "xingchen Q版 a"
+   ],
+   [
+    "art/xingchen-04-1-src.webp",
+    "角色/xingchen/04_Q版/xingchen Q版 b.png",
+    "xingchen Q版 b"
+   ]
+  ],
+  "05": [
+   [
+    "art/xingchen-05-0-src.webp",
+    "角色/xingchen/05_头像/xingchen 头像 a.png",
+    "xingchen 头像 a"
+   ],
+   [
+    "art/xingchen-05-1-src.webp",
+    "角色/xingchen/05_头像/xingchen 头像 b.png",
+    "xingchen 头像 b"
+   ]
+  ]
  }
 };
