@@ -2621,5 +2621,62 @@ const ART= {
     "xingchen 头像 b"
    ]
   ]
+ },
+ "modelscope":{
+  "01": [
+   [
+    "art/modelscope-01-0-src.webp",
+    "角色/modelscope/01_立绘/modelscope a 奇幻.png",
+    "modelscope a 奇幻"
+   ],
+   [
+    "art/modelscope-01-1-src.webp",
+    "角色/modelscope/01_立绘/modelscope b 科幻.png",
+    "modelscope b 科幻"
+   ]
+  ],
+  "02": [
+   [
+    "art/modelscope-02-0-src.webp",
+    "角色/modelscope/02_三视图/modelscope 三视图 奇幻.png",
+    "modelscope 三视图 奇幻"
+   ],
+   [
+    "art/modelscope-02-1-src.webp",
+    "角色/modelscope/02_三视图/modelscope 三视图 科幻.png",
+    "modelscope 三视图 科幻"
+   ]
+  ],
+  "03": [
+   [
+    "art/modelscope-03-0-src.webp",
+    "角色/modelscope/03_补充设定/modelscope 补充设定.png",
+    "modelscope 补充设定"
+   ]
+  ],
+  "04": [
+   [
+    "art/modelscope-04-0-src.webp",
+    "角色/modelscope/04_Q版/modelscope Q版 a.png",
+    "modelscope Q版 a"
+   ],
+   [
+    "art/modelscope-04-1-src.webp",
+    "角色/modelscope/04_Q版/modelscope Q版 b.png",
+    "modelscope Q版 b"
+   ]
+  ],
+  "05": [
+   [
+    "art/modelscope-05-0-src.webp",
+    "角色/modelscope/05_头像/modelscope 头像 a.png",
+    "modelscope 头像 a"
+   ],
+   [
+    "art/modelscope-05-1-src.webp",
+    "角色/modelscope/05_头像/modelscope 头像 b.png",
+    "modelscope 头像 b"
+   ]
+  ]
  }
 };
